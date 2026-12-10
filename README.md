@@ -24,3 +24,5 @@ If you're on 0.4.7 or older, unzip 0.4.8 by hand once. After that, updates are o
 - [Open an issue](https://github.com/SensoredRooster/ReserveScout-Downloads/issues/new?labels=bug) here.
 
 Please include what happened, the steps to get there, and your Reserve Scout version.
+
+**Safety tip:** Never run code or commands that someone posts in a comment, issue or chat, even if it claims to fix your problem. Real fixes only come through official releases from The A-Team.
